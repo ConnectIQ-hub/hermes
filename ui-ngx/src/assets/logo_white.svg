@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2000" viewBox="0 0 2000 2000">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #309ffc;
+      }
+
+      .cls-2 {
+        fill: #fff;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <circle id="Elipsa_1" data-name="Elipsa 1" class="cls-1" cx="974.5" cy="1000.5" r="516.5"/>
+  <path id="Elipsa_2" data-name="Elipsa 2" class="cls-2" d="M975,645c196.61,0,427.82,171.674,356,356-75.62,194.08-159.39,356-356,356s-356-159.39-356-356S778.387,645,975,645Z"/>
+  <circle id="Elipsa_3" data-name="Elipsa 3" class="cls-1" cx="975" cy="1000" r="167"/>
+  <rect id="Obdélník_1" data-name="Obdélník 1" class="cls-1" x="975" y="833" width="380" height="334"/>
+  <rect id="Obdélník_2" data-name="Obdélník 2" class="cls-1" x="563" y="976" width="290" height="49"/>
+</svg>
